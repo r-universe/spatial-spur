@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/spatial-spur/spatial-spur.r-universe.dev
 	branch = HEAD
+[submodule "spatialSpur"]
+	path = spatialSpur
+	url = https://github.com/spatial-spur/spatial-rust
+	branch = r-dist
